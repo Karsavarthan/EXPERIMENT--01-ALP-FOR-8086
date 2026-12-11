@@ -1,7 +1,7 @@
-# EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
+## Name : Karsavarthan R R
+## Roll no : 212223230100
+## EXPERIMENT-01:ALP FOR 8086
+
 
 
 
@@ -77,26 +77,121 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 
 ## Programs for arithmetic  operations
 
-## Addition  of 8 bit ALP 
+## Addition  of 16-bit ALP: 
 
+```
+org 100h
+mov ax,5aa3h
+mov bx,776fh 
+mov ax,[bx]
+add ax,bx
+ret 
 
+```
 
 ## Output  
+<img width="1198" height="781" alt="Screenshot 2025-08-21 143521" src="https://github.com/user-attachments/assets/101cdaa9-449b-4634-b4e9-caa1d2f5c39f" />
+
+
  
-## Subtraction   of 8 bit numbers  ALP 
+## Subtraction  of 16-bit ALP 
+```
+org 100h
+mov ax,5aa3h   
+mov [4567h],8bcdh
+mov cx,[4567h] 
+mov cx,ax
+sub ax,cx
+ret
+```
  
 ## Output  
-## Multiplication alp 
+<img width="1327" height="809" alt="Screenshot 2025-08-21 144252" src="https://github.com/user-attachments/assets/b967ca3d-8097-4423-982a-d3d33460af62" />
+
+
+## Multiplication of 16-bit ALP: 
+```
+org 100h
+mov ax,5aa3h 
+mov bx,2cdbh
+mul ax
+ret
+```
  ## Output  
 
+<img width="1241" height="791" alt="Screenshot 2025-08-21 133927" src="https://github.com/user-attachments/assets/88f5e026-cd81-4d77-b674-f0e5bf9d225f" />
 
-## Division alp 
+
+## Division of 16-bit ALP: 
+```
+org 100h
+mov ax,5aa3h 
+mov bx,[2cdbh]
+div bx
+ret
+
+
+```
 
 ## Output  
+<img width="1236" height="786" alt="Screenshot 2025-08-21 134218" src="https://github.com/user-attachments/assets/526569b1-f79b-4fed-adcf-89681d0b646c" />
+
+## Program for Logical Operations:
+
+## AND operation of 8-bit ALP:
+```
+org 100h
+mov ax,5aa3h 
+mov bx,8090h
+mov ax,[bx]
+and ax,bx
+ret
+```
+## Output:
+
+<img width="1190" height="771" alt="Screenshot 2025-08-21 134517" src="https://github.com/user-attachments/assets/b8e05f02-b8cc-4e6b-823e-70c0e22fb27a" />
+
+## OR operation for 8-bit ALP :
+```
+org 100h
+mov ax,5aa3h 
+mov bx,8090h
+or ax,bx
+ret
+```
+## Output:
+<img width="1309" height="778" alt="Screenshot 2025-08-21 134722" src="https://github.com/user-attachments/assets/5dfca25b-b0e0-48bb-a478-43d81dbdc9f3" />
+
+
+## NOT operation for 8-bit ALP:
+```
+org 100h
+mov ax,5aa3h 
+mov bx,[8090h]
+not bx
+ret
+```
+## Output:
+<img width="1190" height="758" alt="Screenshot 2025-08-21 134906" src="https://github.com/user-attachments/assets/f6815ff2-7b46-4bdf-a477-91804b41295a" />
+
+## XOR operation for 8-bit ALP:
+```
+org 100h
+mov ax,5aa3h  
+mov bx,[8090h]  
+mov ax,[bx]
+xor ax,bx
+ret 
+```
+
+## Output:
+<img width="1189" height="779" alt="Screenshot 2025-08-21 135111" src="https://github.com/user-attachments/assets/b571fbe5-924a-4e78-958d-bf212810d7fb" />
+
+
 
 
 ## Result :
- 
+Thus, to write and execute ALP on fundamental arithmetic and logical operations is successfully executed
 
 
 
